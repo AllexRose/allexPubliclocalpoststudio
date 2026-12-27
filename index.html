@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Estudio de publicaciones local</title>
+<style>
+:root{color-scheme:light;--ink:#182536;--blue:#174fc2;--muted:#51637a;--line:#dbe3ef;--bg:#f3f6fb}
+*{box-sizing:border-box}html{scroll-padding-top:1.5rem}
+body{margin:0;font:1.05rem/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:52rem;margin:auto;padding:1.25rem}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:1.1rem;padding:.6rem .3rem 1.4rem;font-size:.95rem}
+nav .brand{margin-right:auto;font-weight:700;color:var(--ink);text-decoration:none}
+nav a{color:var(--blue);text-decoration:none;font-weight:550}
+nav a:hover{text-decoration:underline}
+article{padding:clamp(1.5rem,5vw,3.2rem);border-radius:1.5rem;background:#fff;border:1px solid var(--line);box-shadow:0 .45rem 1.6rem #253a5d0a;margin-bottom:1.5rem}
+h1,h2{letter-spacing:-.03em;line-height:1.15;margin:.4rem 0 .85rem}
+h1{font-size:clamp(1.9rem,5vw,3rem)}h2{font-size:1.3rem;margin:1.8rem 0 .45rem}
+p,li{margin:.4rem 0 .9rem}ul{padding-left:1.3rem}a{color:var(--blue);text-underline-offset:.2rem}
+.eyebrow{font-size:.88rem;color:var(--blue);font-weight:650;letter-spacing:.02em;text-transform:uppercase}
+.intro{font-size:1.14rem;color:var(--muted);line-height:1.52}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.9rem;margin:1.2rem 0}
+.card{padding:1rem 1.1rem;border-radius:1rem;background:#f8fafd;border:1px solid var(--line)}
+.card strong{display:block;margin-bottom:.25rem}
+.actions{padding-top:1.2rem;margin-top:1.8rem;border-top:1px solid var(--line);display:flex;gap:1.2rem;flex-wrap:wrap;font-size:.98rem}
+footer.site{text-align:center;color:var(--muted);font-size:.88rem;padding:.5rem 0 1.5rem}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Navegación principal">
+  <a class="brand" href="./">Estudio de publicaciones local</a>
+  <a href="./">Inicio</a>
+  <a href="privacidad.html">Privacidad</a>
+  <a href="condiciones.html">Condiciones</a>
+</nav>
+<article>
+  <header>
+    <div class="eyebrow">Aplicación de escritorio para macOS</div>
+    <h1>Estudio de publicaciones local</h1>
+    <p class="intro">Herramienta de escritorio para preparar vídeos en tu Mac, revisar cada detalle antes de subir y publicarlos o enviarlos como borrador a las cuentas oficiales que administras.</p>
+  </header>
+
+  <h2>Plataformas compatibles</h2>
+  <div class="grid">
+    <div class="card">
+      <strong>YouTube</strong>
+      <small>OAuth 2.0 oficial (YouTube Data API v3). Sube vídeos, portada opcional, metadatos, audiencia, declaración de contenido sintético y programación.</small>
+    </div>
+    <div class="card">
+      <strong>Facebook</strong>
+      <small>Meta Graph API oficial para páginas administradas. Permite enviar borradores, publicar o programar vídeos de página.</small>
+    </div>
+    <div class="card">
+      <strong>TikTok</strong>
+      <small>Login Kit y Content Posting API v2. Envía vídeos a la bandeja como borrador (<code>video.upload</code>) o, si está autorizado, mediante Direct Post (<code>video.publish</code>) con declaración de IA (<code>is_aigc</code>).</small>
+    </div>
+  </div>
+
+  <h2>Control y seguridad antes de cada envío</h2>
+  <ul>
+    <li>Vista previa local del vídeo, descripción, etiquetas y destino exacto antes de aprobar.</li>
+    <li>Simulación obligatoria sin transmisión de archivos y protección local contra envíos duplicados.</li>
+    <li>Almacenamiento seguro de credenciales en el Llavero de macOS; este sitio web es únicamente informativo y no da acceso a cuentas ni archivos.</li>
+  </ul>
+
+  <footer class="actions">
+    <a href="privacidad.html">Política de privacidad</a>
+    <a href="condiciones.html">Condiciones del servicio</a>
+  </footer>
+</article>
+<footer class="site">Estudio de publicaciones local · Página informativa pública</footer>
+</main>
+</body>
+</html>
